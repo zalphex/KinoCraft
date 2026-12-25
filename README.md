@@ -1,6 +1,8 @@
 # KinoCraft
 
-**Minecraft 26.4 · NeoForge · Java 25** &nbsp; [Скачать мод](https://github.com/zalphex/KinoCraft/releases/latest) · [English guide](Quick-start-EN.md)
+**Русский** · [English](README.en.md)
+
+**Minecraft 26.4 · NeoForge · Java 25** &nbsp; [Скачать мод](https://github.com/zalphex/KinoCraft/releases/latest)
 
 Соберите кинотеатр в Minecraft и смотрите видео вместе. Ведущий открывает сайт в игровом браузере, а игроки в зоне слышимости колонок автоматически видят тот же экран. Можно ходить по залу, передавать управление и ставить видео на общую паузу.
 

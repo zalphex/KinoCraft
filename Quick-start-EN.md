@@ -1,7 +1,8 @@
 # KinoCraft 0.5.9 · Minecraft 26.4
 
-## Install
+[Full illustrated guide and recipes](README.en.md)
 
+## Install
 
 1. Close the clients and stop the server. Back up your world. Replace the previous KinoCraft JAR in the server's `mods` folder and each player's `mods` folder with `KinoCraft-26.4-0.5.9.jar`. Tested with NeoForge 26.4.0.34-beta and Java 25.
 2. Players need 64-bit Windows 10 or 11 with H.264 media support. The player controlling the browser also needs Microsoft Edge WebView2 Runtime and .NET Framework 4.8. The dedicated server relays the stream using the existing game connection.
@@ -15,7 +16,7 @@ Right-click the tower, then select **Test** to check the picture and sound. Clic
 
 ## Watch together
 
-![English remote during a shared screening](Иллюстрации/remote-en.png)
+![Shared playback controls and personal volume slider](docs/images/controls.png)
 
 - Walk within 60 blocks of a connected speaker to join automatically. Keep the equipment in loaded chunks. Sound is strongest within 8 blocks and then fades. Turn around to hear the speaker on the other side.
 - Press **K** to open the remote. Choose **Use** to take control. The page reloads on your computer, which needs access to the site. Play, pause, seeking and **Stop** affect everyone. **Wait for me** pauses the group for up to 30 seconds.
