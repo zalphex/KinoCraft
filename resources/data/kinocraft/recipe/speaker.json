@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PIP",
+    "PNP",
+    "PRP"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "P": "#minecraft:planks",
+    "N": "minecraft:note_block"
+  },
+  "result": {
+    "id": "kinocraft:speaker",
+    "count": 2
+  }
+}

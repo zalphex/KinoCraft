@@ -1,0 +1,9 @@
+.dev/
+mods/
+__pycache__/
+*.pyc
+*.log
+*.zip
+*.jar
+.idea/
+.vscode/

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "ACA"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "C": "minecraft:copper_ingot",
+    "A": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "kinocraft:ram",
+    "count": 1
+  }
+}

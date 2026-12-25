@@ -1,0 +1,19 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All rights reserved"
+[[mods]]
+modId="kinocraft"
+version="0.5.9"
+displayName="KinoCraft"
+description="Домашний кинотеатр, модульный LCD-экран и синхронный просмотр. Ведущий делится изображением и звуком игрового браузера."
+[[dependencies.kinocraft]]
+modId="minecraft"
+type="required"
+versionRange="[26.4]"
+side="BOTH"
+[[dependencies.kinocraft]]
+modId="neoforge"
+type="required"
+versionRange="[26.4.0.34-beta,26.4.1)"
+side="BOTH"
+

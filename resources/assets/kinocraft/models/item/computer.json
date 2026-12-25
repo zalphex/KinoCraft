@@ -1,0 +1,22 @@
+{
+  "parent": "kinocraft:block/computer",
+  "display": {
+    "gui": {
+      "rotation": [
+        19,
+        215,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    }
+  }
+}

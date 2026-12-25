@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "CCC",
+    "SSS"
+  ],
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "kinocraft:cable",
+    "count": 8
+  }
+}

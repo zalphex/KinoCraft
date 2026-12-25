@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kinocraft:block/mouse",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "kinocraft:block/mouse",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kinocraft:block/mouse",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kinocraft:block/mouse",
+      "y": 270
+    }
+  }
+}

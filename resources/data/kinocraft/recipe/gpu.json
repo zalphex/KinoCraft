@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "CRC",
+    "AIA"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "C": "minecraft:copper_ingot",
+    "A": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "kinocraft:gpu",
+    "count": 1
+  }
+}

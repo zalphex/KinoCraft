@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CC",
+    "WI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "C": "minecraft:copper_ingot",
+    "W": "minecraft:water_bucket"
+  },
+  "result": {
+    "id": "kinocraft:cpu_cooler",
+    "count": 1
+  }
+}

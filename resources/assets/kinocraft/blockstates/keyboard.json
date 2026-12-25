@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kinocraft:block/keyboard",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "kinocraft:block/keyboard",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kinocraft:block/keyboard",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kinocraft:block/keyboard",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "abc",
+    "def",
+    "ghi"
+  ],
+  "key": {
+    "a": "kinocraft:cpu",
+    "b": "kinocraft:cpu_cooler",
+    "c": "kinocraft:ram",
+    "d": "kinocraft:gpu",
+    "e": "kinocraft:motherboard",
+    "f": "kinocraft:ssd",
+    "g": "kinocraft:power_supply",
+    "h": "kinocraft:pc_case",
+    "i": "kinocraft:case_fans"
+  },
+  "result": {
+    "id": "kinocraft:computer",
+    "count": 1
+  }
+}

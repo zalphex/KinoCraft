@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "kinocraft:computer",
+    "kinocraft:lcd",
+    "kinocraft:keyboard",
+    "kinocraft:mouse",
+    "kinocraft:speaker"
+  ]
+}
